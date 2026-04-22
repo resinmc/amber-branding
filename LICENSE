@@ -1,0 +1,36 @@
+Branding License
+
+The following are branding assets:
+- Logo(s)
+- Wordmark(s)
+- Official artwork contained in this directory
+- Distinctive visual identity elements contained in this directory
+
+These assets are NOT licensed under the AGPLv3.
+
+Permissions:
+You may use the branding assets only in connection with unmodified,
+official versions of the software.
+
+Restrictions:
+You may NOT:
+- Use these branding assets for modified or forked versions
+- Present a modified or forked version as the official project
+- Use the name "Amber" in a way that is likely to cause confusion about
+  origin, affiliation, endorsement, or official status
+- Use the branding in a way that implies endorsement without permission
+
+If you modify or fork the software, you must remove branding assets from
+the modified distribution unless you have explicit permission to keep them.
+
+If you receive permission to use branding assets with a modified distribution,
+you must include a visible link to the official upstream repository:
+https://github.com/resinmc/amber
+
+Nominative references to Amber for compatibility, attribution, or factual
+description are permitted so long as they do not imply endorsement,
+affiliation, or official status.
+
+For permission requests, contact: amber@resinmc.net
+
+All rights reserved.
